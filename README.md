@@ -129,4 +129,4 @@ docs/                        中英文设计文档、截图与实机演示视频
 ## 素材声明与开源协议
 
 - **程序代码**：本仓库全部原创 C# 代码采用 [MIT License](LICENSE) 开源。
-- **第三方素材**：部分基础美术、音效与字体来自 GoldMetal 的 Undead Survivor 教程资源包，背景音乐与字体遵循各自原始条款，详见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。角色序列帧包含使用生成式 AI 辅助制作并经手动修整的内容。
+- **第三方素材**：部分基础美术、音效与字体来自 GoldMetal 的 Undead Survivor 教程资源包、Retro Game Music Pack 及开源像素字体，遵循各自原始许可。角色序列帧包含使用生成式 AI 辅助制作并经手动修整的内容。

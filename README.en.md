@@ -129,4 +129,4 @@ docs/                        Bilingual design notes, screenshots, and gameplay d
 ## Credits & License
 
 - **Source Code**: All original C# scripts in this repository are released under the [MIT License](LICENSE).
-- **Third-Party Assets**: Base sprites, SFX, BGM, and fonts include resources from GoldMetal's Undead Survivor course asset pack and upstream creators; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for full attribution and license scope. Character sprite sheets include generative-AI-assisted frames refined manually.
+- **Third-Party Assets**: Base sprites, SFX, BGM, and fonts include resources from GoldMetal's Undead Survivor course asset pack, the Retro Game Music Pack, and upstream pixel fonts under their respective original licenses. Character sprite sheets include generative-AI-assisted frames refined manually.
