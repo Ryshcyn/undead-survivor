@@ -7,7 +7,7 @@
 
 [中文 README](README.md) · [Download macOS Build](https://github.com/Ryshcyn/undead-survivor/releases/latest) · [1-Minute Gameplay Demo](docs/video/Undead_Survivor_Demo.mp4) · [Design & Tech Notes](docs/design-document.en.md)
 
-A 2D top-down roguelike survival game built independently in Unity 6 and C#. Dodge escalating waves of enemies, combine auto-firing weapons and passive gear during each run, and survive 10 progressive stages over 5 minutes to win.
+A *Vampire Survivors*-inspired 2D top-down roguelike survival game built independently in Unity 6 and C#. Dodge escalating waves of enemies, combine auto-firing weapons and passive gear during each run, and survive 10 progressive stages over 5 minutes to win.
 
 ![Late-game combat](docs/images/gameplay-late.png)
 
@@ -20,7 +20,7 @@ A 2D top-down roguelike survival game built independently in Unity 6 and C#. Dod
 | Role | Solo Developer |
 | Timeline | Feb 2026 – Jun 2026 |
 | Engine & Language | Unity 6.3 (`6000.3.10f1`) · C# |
-| Genre | 2D Top-Down Roguelike Survival |
+| Genre | Vampire Survivors-like · 2D Top-Down Roguelike Survival |
 | Match Duration | 5 minutes (10 escalating waves) |
 
 Independently handled gameplay design, C# architecture, combat balancing, AI-assisted sprite sheet creation and Animator setup, playtesting, and macOS Universal builds.

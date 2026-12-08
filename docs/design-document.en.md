@@ -6,10 +6,10 @@
 | --- | --- |
 | Role & Timeline | Solo Developer (Feb 2026 – Jun 2026) |
 | Engine & Language | Unity 6.3 (`6000.3.10f1`) · C# · 2D Physics |
-| Genre & Pacing | 2D Top-Down Roguelike Survival · 5-minute run (10 wave stages) |
+| Genre & Pacing | Vampire Survivors-like (2D Top-Down Roguelike Survival) · 5-minute run (10 wave stages) |
 | Scope | Gameplay design, C# systems, combat balancing, AI-assisted sprite animation, playtesting & macOS build |
 
-The goal behind this project was straightforward: pack simple controls, punchy upgrade feedback, and intense late-game crowd pressure into a compact 5-minute roguelike survival run that feels good to replay.
+Inspired by the auto-attack and in-run build-crafting loop of *Vampire Survivors*, this project sets out to pack simple controls, punchy upgrade feedback, and intense late-game crowd pressure into a compact 5-minute survival run that feels good to replay.
 
 ![Late-game combat](images/gameplay-late.png)
 

@@ -7,7 +7,7 @@
 
 [English README](README.en.md) · [下载 macOS 试玩版](https://github.com/Ryshcyn/undead-survivor/releases/latest) · [1 分钟实机演示](docs/video/Undead_Survivor_Demo.mp4) · [游戏设计与技术说明](docs/design-document.zh-CN.md)
 
-一款使用 Unity 6 与 C# 独立开发的 2D 俯视角 Roguelike 生存游戏。玩家需要操控角色走位、自动索敌作战并搭配局内升级构筑，在 5 分钟内顶住 10 个逐步增强的敌人波次即可通关。
+一款受《吸血鬼幸存者》（Vampire Survivors）玩法启发、使用 Unity 6 与 C# 独立开发的类吸血鬼幸存者 2D 俯视角 Roguelike 生存游戏。玩家需要操控角色走位、自动索敌作战并搭配局内升级构筑，在 5 分钟内顶住 10 个逐步增强的敌人波次即可通关。
 
 ![后期战斗实机画面](docs/images/gameplay-late.png)
 
@@ -20,7 +20,7 @@
 | 开发方式 | 个人独立开发 |
 | 开发周期 | 2026 年 2 月 — 2026 年 6 月 |
 | 引擎与语言 | Unity 6.3（`6000.3.10f1`）· C# |
-| 游戏类型 | 2D 俯视角 Roguelike 生存 |
+| 游戏类型 | 类吸血鬼幸存者 · 2D 俯视角 Roguelike 生存 |
 | 单局时长 | 5 分钟（共 10 个波次阶段） |
 
 独立完成玩法设计、C# 程序架构、数值调优、AI 辅助角色序列帧制作与动画配置、测试打磨及 macOS 通用版打包。
