@@ -1,6 +1,10 @@
 using UnityEngine;
 using UnityEngine.UI;
 
+/// <summary>
+/// Represents a selectable upgrade card in the level-up UI, handling weapon/gear creation,
+/// standard level-ups, overflow upgrades, and instant healing.
+/// </summary>
 public class Item : MonoBehaviour
 {
     public ItemData data;
@@ -54,6 +58,7 @@ public class Item : MonoBehaviour
 
 
 
+    /// <summary>Applies this upgrade card's effect when chosen by the player.</summary>
     public void OnClick()
     {
         switch (data.itemType)

@@ -1,5 +1,8 @@
 using UnityEngine;
 
+/// <summary>
+/// Represents a pooled projectile or infinite-pierce orbital blade with lifetime and boundary recycling.
+/// </summary>
 public class Bullet : MonoBehaviour
 {
     public float damage;
@@ -32,6 +35,10 @@ public class Bullet : MonoBehaviour
         }
     }
 
+    /// <summary>Configures damage, pierce count, and launch velocity for this projectile.</summary>
+    /// <param name="damage">Final damage dealt on enemy contact.</param>
+    /// <param name="per">Remaining enemy pierces, or <c>-100</c> for infinite-pierce orbital weapons.</param>
+    /// <param name="dir">Normalized travel direction for ranged projectiles.</param>
     public void Init(float damage, int per, Vector3 dir)
     {
         this.damage = damage;

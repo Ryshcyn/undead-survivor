@@ -2,6 +2,10 @@ using System.Collections;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
+/// <summary>
+/// Central singleton managing match lifecycle, player progression, natural regeneration,
+/// pause/resume time scaling, and victory/defeat transitions.
+/// </summary>
 public class GameManager : MonoBehaviour
 {
     public static GameManager instance; // 单例模式
@@ -88,6 +92,7 @@ public class GameManager : MonoBehaviour
         AudioManager.instance.PlaySfx(AudioManager.Sfx.Select);
     }
 
+    /// <summary>Triggers the defeat sequence and opens the result screen.</summary>
     public void GameOver()
     {
         StartCoroutine(GameOverRoutine());
@@ -106,6 +111,7 @@ public class GameManager : MonoBehaviour
         AudioManager.instance.PlayBgm(false);
         AudioManager.instance.PlaySfx(AudioManager.Sfx.Lose);
     }
+    /// <summary>Triggers the victory sequence after surviving the full match duration.</summary>
     public void GameVictory()
     {
         StartCoroutine(GameVictoryRoutine());
@@ -150,6 +156,7 @@ public class GameManager : MonoBehaviour
         }
     }
 
+    /// <summary>Reloads the scene and immediately restarts with the same character.</summary>
     public void GameRetry()
     {
         PlayerPrefs.SetInt("BackToCharSelect", 1);
@@ -222,6 +229,7 @@ public class GameManager : MonoBehaviour
         }
     }
 
+    /// <summary>Awards one experience point and triggers a level-up when the threshold is met.</summary>
     public void GetExp()
     {
         if (!isLive)
@@ -240,6 +248,7 @@ public class GameManager : MonoBehaviour
         }
     }
 
+    /// <summary>Pauses gameplay simulation and freezes <see cref="Time.timeScale"/>.</summary>
     public void Stop()
     {
         isLive = false;
@@ -247,6 +256,7 @@ public class GameManager : MonoBehaviour
         Time.timeScale = 0;
     }
 
+    /// <summary>Resumes gameplay simulation and restores <see cref="Time.timeScale"/>.</summary>
     public void Resume()
     {
         isLive = true;

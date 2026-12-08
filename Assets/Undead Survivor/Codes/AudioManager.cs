@@ -1,5 +1,8 @@
 using UnityEngine;
 
+/// <summary>
+/// Singleton managing looping background music, high-pass pause effects, and multi-channel SFX playback.
+/// </summary>
 public class AudioManager : MonoBehaviour
 {
     public static AudioManager instance;
@@ -54,6 +57,8 @@ public class AudioManager : MonoBehaviour
 
     }
 
+    /// <summary>Starts or stops the looping background music track.</summary>
+    /// <param name="isPlay">True to play BGM; false to stop it.</param>
     public void PlayBgm(bool isPlay)
     {
         if (isPlay)
@@ -66,11 +71,15 @@ public class AudioManager : MonoBehaviour
         }
     }
 
+    /// <summary>Toggles the high-pass filter on the background music during level-up pauses.</summary>
+    /// <param name="isPlay">True to enable the filter; false to disable it.</param>
     public void EffectBgm(bool isPlay)
     {
         bgmEffect.enabled = isPlay;
     }
 
+    /// <summary>Plays a sound effect on the next available audio channel.</summary>
+    /// <param name="sfx">Sound effect identifier.</param>
     public void PlaySfx(Sfx sfx)
     {
         for (int index = 0; index < sfxPlayer.Length; index++)
@@ -94,6 +103,8 @@ public class AudioManager : MonoBehaviour
         }
     }
 
+    /// <summary>Updates the background music volume.</summary>
+    /// <param name="vol">Normalized volume in <c>[0, 1]</c>.</param>
     public void SetBgmVolume(float vol)
     {
         bgmVolume = vol;
@@ -101,6 +112,8 @@ public class AudioManager : MonoBehaviour
             bgmPlayer.volume = vol;
     }
 
+    /// <summary>Updates the volume across all sound-effect channels.</summary>
+    /// <param name="vol">Normalized volume in <c>[0, 1]</c>.</param>
     public void SetSfxVolume(float vol)
     {
         sfxVolume = vol;

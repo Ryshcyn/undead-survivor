@@ -1,5 +1,8 @@
 using UnityEngine;
 
+/// <summary>
+/// Periodically scans for nearby enemies within <see cref="scanRange"/> and caches the closest target.
+/// </summary>
 public class Scanner : MonoBehaviour
 {
     public float scanRange;

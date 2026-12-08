@@ -1,5 +1,8 @@
 using UnityEngine;
 
+/// <summary>
+/// Recycles infinite-map ground tiles and out-of-bounds enemies when they exit the player's active area trigger.
+/// </summary>
 public class Reposition : MonoBehaviour
 {
 

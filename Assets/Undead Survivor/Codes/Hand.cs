@@ -1,5 +1,8 @@
 using UnityEngine;
 
+/// <summary>
+/// Mirrors equipped left/right hand weapon sprites and sorting order to match player facing direction.
+/// </summary>
 public class Hand : MonoBehaviour
 {
     public bool isLeft;

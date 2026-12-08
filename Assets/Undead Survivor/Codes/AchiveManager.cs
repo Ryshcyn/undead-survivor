@@ -2,6 +2,9 @@ using System;
 using System.Collections;
 using UnityEngine;
 
+/// <summary>
+/// Tracks character-unlock achievements via <see cref="PlayerPrefs"/> and displays unlock toast notifications.
+/// </summary>
 public class AchiveManager : MonoBehaviour
 {
     public GameObject[] lockCharacters;
@@ -46,7 +49,7 @@ public class AchiveManager : MonoBehaviour
         PlayerPrefs.Save();
     }
 
-    // 公开方法：将该方法绑定到 UI Button 的 OnClick 即可重置全部解锁存档
+    /// <summary>Clears all saved character-unlock achievements and refreshes the character selection UI.</summary>
     public void ResetAchive()
     {
         // 清除成就相关的 PlayerPrefs

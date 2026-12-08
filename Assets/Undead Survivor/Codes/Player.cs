@@ -1,5 +1,8 @@
 using UnityEngine;
 
+/// <summary>
+/// Controls player movement, sprite orientation, animator parameters, and enemy contact damage.
+/// </summary>
 public class Player : MonoBehaviour
 {
     public Vector2 inputVec;

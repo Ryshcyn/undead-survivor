@@ -1,5 +1,8 @@
 using UnityEngine;
 
+/// <summary>
+/// Applies passive equipment bonuses (attack rate gloves or movement speed shoes) to the player.
+/// </summary>
 public class Gear : MonoBehaviour
 {
     const float BaseSpinSpeed = 150f;
@@ -9,6 +12,8 @@ public class Gear : MonoBehaviour
     public ItemData.ItemType type;
     public float rate;
 
+    /// <summary>Attaches this gear to the player and applies its initial bonus.</summary>
+    /// <param name="data">Equipment configuration asset.</param>
     public void Init(ItemData data)
     {
         // 基础设置
@@ -22,12 +27,15 @@ public class Gear : MonoBehaviour
         ApplyGear();
     }
 
+    /// <summary>Updates the gear modifier rate and reapplies its effect.</summary>
+    /// <param name="rate">New fractional bonus rate (e.g., <c>0.2f</c> for +20%).</param>
     public void LevelUp(float rate)
     {
         this.rate = rate;
         ApplyGear();
     }
 
+    /// <summary>Recalculates affected weapon or player movement stats based on <see cref="type"/>.</summary>
     public void ApplyGear()
     {
         switch (type)

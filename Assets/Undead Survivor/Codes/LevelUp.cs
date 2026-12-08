@@ -1,6 +1,9 @@
 using UnityEngine;
 using UnityEngine.UI;
 
+/// <summary>
+/// Controls the level-up modal panel, pausing gameplay and presenting three distinct random upgrade choices.
+/// </summary>
 public class LevelUp : MonoBehaviour
 {
     RectTransform rect;
@@ -12,6 +15,7 @@ public class LevelUp : MonoBehaviour
         items = GetComponentsInChildren<Item>(true);
     }
 
+    /// <summary>Displays the level-up modal, pauses gameplay, and enables the BGM low-pass/high-pass effect.</summary>
     public void show()
     {
         Next();
@@ -21,6 +25,7 @@ public class LevelUp : MonoBehaviour
         AudioManager.instance.EffectBgm(true);
     }
 
+    /// <summary>Hides the level-up modal and resumes gameplay.</summary>
     public void hide()
     {
         rect.localScale = Vector3.zero;
@@ -29,6 +34,8 @@ public class LevelUp : MonoBehaviour
         AudioManager.instance.EffectBgm(false);
     }
 
+    /// <summary>Programmatically grants the upgrade item at <paramref name="index"/> (used for starting weapons).</summary>
+    /// <param name="index">Index in the child <see cref="Item"/> list.</param>
     public void Select(int index)
     {
         if (items == null || items.Length == 0)

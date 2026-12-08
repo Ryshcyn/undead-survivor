@@ -1,6 +1,9 @@
 using UnityEngine;
 using UnityEngine.UI;
 
+/// <summary>
+/// Handles in-game Escape-key pausing, pause-menu navigation, and embedded audio/display settings.
+/// </summary>
 public class PauseMenu : MonoBehaviour
 {
     [Header("# Panels")]
@@ -40,6 +43,7 @@ public class PauseMenu : MonoBehaviour
             OnPause();
     }
 
+    /// <summary>Opens the pause menu and freezes gameplay.</summary>
     public void OnPause()
     {
         isPaused = true;
@@ -47,6 +51,7 @@ public class PauseMenu : MonoBehaviour
         GameManager.instance.Stop();
     }
 
+    /// <summary>Closes the pause and settings panels and resumes gameplay.</summary>
     public void OnResume()
     {
         isPaused = false;
@@ -55,6 +60,7 @@ public class PauseMenu : MonoBehaviour
         GameManager.instance.Resume();
     }
 
+    /// <summary>Switches from the pause menu to the settings panel and syncs UI controls.</summary>
     public void OpenSettings()
     {
         isInitializing = true;
@@ -64,6 +70,7 @@ public class PauseMenu : MonoBehaviour
         isInitializing = false;
     }
 
+    /// <summary>Persists settings and returns to the pause menu.</summary>
     public void CloseSettings()
     {
         SettingsManager.instance.SaveAll();
@@ -71,6 +78,7 @@ public class PauseMenu : MonoBehaviour
         pausePanel.SetActive(true);
     }
 
+    /// <summary>Aborts the current run and returns to the character selection screen.</summary>
     public void OnClickQuit()
     {
         // 暂停中退出 → 回到主菜单

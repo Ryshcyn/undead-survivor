@@ -1,6 +1,9 @@
 using UnityEngine;
 using UnityEngine.UI;
 
+/// <summary>
+/// Manages the main-menu settings panel and binds UI sliders/toggles to <see cref="SettingsManager"/>.
+/// </summary>
 public class MainMenuSettings : MonoBehaviour
 {
     [Header("# Settings UI")]
@@ -21,6 +24,7 @@ public class MainMenuSettings : MonoBehaviour
             settingsPanel.SetActive(false);
     }
 
+    /// <summary>Displays the main-menu settings panel and loads current persisted values.</summary>
     public void OpenSettings()
     {
         isInitializing = true;
@@ -30,6 +34,7 @@ public class MainMenuSettings : MonoBehaviour
         isInitializing = false;
     }
 
+    /// <summary>Saves settings and returns to the main menu panel.</summary>
     public void CloseSettings()
     {
         SettingsManager.instance.SaveAll();

@@ -1,5 +1,8 @@
 using UnityEngine;
 
+/// <summary>
+/// Anchors a screen-space UI element (such as the player health bar) to the player's world position.
+/// </summary>
 public class Follow : MonoBehaviour
 {
     RectTransform rect;

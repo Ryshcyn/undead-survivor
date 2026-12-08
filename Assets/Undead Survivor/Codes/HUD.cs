@@ -2,6 +2,9 @@ using System;
 using UnityEngine;
 using UnityEngine.UI;
 
+/// <summary>
+/// Updates a single HUD text or slider element (EXP, level, kills, remaining time, health, or wave).
+/// </summary>
 public class HUD : MonoBehaviour
 {
     public enum InfoType { Exp, Level, Kill, Time, Health, Wave }

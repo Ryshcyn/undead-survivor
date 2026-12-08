@@ -1,5 +1,8 @@
 using UnityEngine;
 
+/// <summary>
+/// Persists and applies player audio volume, screen resolution, and fullscreen preferences via <see cref="PlayerPrefs"/>.
+/// </summary>
 public class SettingsManager : MonoBehaviour
 {
     public static SettingsManager instance;
@@ -45,50 +48,63 @@ public class SettingsManager : MonoBehaviour
         Screen.fullScreen = fullscreen;
     }
 
+    /// <summary>Returns the saved BGM volume (defaults to <c>0.5f</c>).</summary>
     public float GetBGMVolume()
     {
         return PlayerPrefs.GetFloat("BGMVolume", 0.5f);
     }
 
+    /// <summary>Returns the saved SFX volume (defaults to <c>0.5f</c>).</summary>
     public float GetSFXVolume()
     {
         return PlayerPrefs.GetFloat("SFXVolume", 0.5f);
     }
 
+    /// <summary>Returns the saved resolution preset index (defaults to 1920x1080).</summary>
     public int GetResolutionIndex()
     {
         return PlayerPrefs.GetInt("ResolutionIndex", 5); // 默认1920×1080
     }
 
+    /// <summary>Returns whether fullscreen mode is enabled.</summary>
     public bool GetFullscreen()
     {
         return PlayerPrefs.GetInt("Fullscreen", 0) == 1;
     }
 
+    /// <summary>Saves and immediately applies the BGM volume.</summary>
+    /// <param name="vol">Normalized volume in <c>[0, 1]</c>.</param>
     public void SetBGMVolume(float vol)
     {
         PlayerPrefs.SetFloat("BGMVolume", vol);
         ApplyBGMVolume(vol);
     }
 
+    /// <summary>Saves and immediately applies the SFX volume.</summary>
+    /// <param name="vol">Normalized volume in <c>[0, 1]</c>.</param>
     public void SetSFXVolume(float vol)
     {
         PlayerPrefs.SetFloat("SFXVolume", vol);
         ApplySFXVolume(vol);
     }
 
+    /// <summary>Saves and applies the resolution preset at <paramref name="index"/>.</summary>
+    /// <param name="index">Index in <see cref="Presets"/>.</param>
     public void SetResolution(int index)
     {
         PlayerPrefs.SetInt("ResolutionIndex", index);
         ApplyResolution(index);
     }
 
+    /// <summary>Saves and toggles fullscreen mode.</summary>
+    /// <param name="fullscreen">True for fullscreen; false for windowed mode.</param>
     public void SetFullscreen(bool fullscreen)
     {
         PlayerPrefs.SetInt("Fullscreen", fullscreen ? 1 : 0);
         Screen.fullScreen = fullscreen;
     }
 
+    /// <summary>Flushes all pending <see cref="PlayerPrefs"/> changes to disk.</summary>
     public void SaveAll()
     {
         PlayerPrefs.Save();

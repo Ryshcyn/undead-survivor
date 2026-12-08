@@ -1,5 +1,8 @@
 using UnityEngine;
 
+/// <summary>
+/// Manages an active player weapon, handling orbital melee placement or auto-aimed ranged fan volleys.
+/// </summary>
 public class Weapon : MonoBehaviour
 {
     public int id; // 武器id
@@ -41,6 +44,9 @@ public class Weapon : MonoBehaviour
         }
     }
 
+    /// <summary>Applies a standard weapon upgrade and refreshes passive gear modifiers.</summary>
+    /// <param name="damage">New base damage before character and level multipliers.</param>
+    /// <param name="count">Additional orbital blades or pierce/volley stacks to add.</param>
     public void LevelUp(float damage, int count)
     {
         this.damage = damage * Character.Damage;
@@ -65,6 +71,8 @@ public class Weapon : MonoBehaviour
             Batch();
     }
 
+    /// <summary>Initializes the weapon from its <see cref="ItemData"/> asset and equips the hand sprite.</summary>
+    /// <param name="data">Weapon configuration asset.</param>
     public void Init(ItemData data)
     {
         // 基础属性

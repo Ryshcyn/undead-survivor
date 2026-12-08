@@ -2,6 +2,9 @@ using System.Collections;
 using Unity.VisualScripting;
 using UnityEngine;
 
+/// <summary>
+/// Controls pooled enemy chasing, hit knockback, elite stat scaling, and death rewards.
+/// </summary>
 public class Enemy : MonoBehaviour
 {
     public float speed;
@@ -65,11 +68,19 @@ public class Enemy : MonoBehaviour
 
     public bool isElite;
 
+    /// <summary>Initializes a standard enemy instance from wave spawn data.</summary>
+    /// <param name="data">Interpolated wave stats for this enemy.</param>
     public void Init(SpawnData data)
     {
         Init(data, false, 1f, 1f, 1f);
     }
 
+    /// <summary>Initializes an enemy instance with optional elite multipliers and tinting.</summary>
+    /// <param name="data">Base or interpolated wave stats.</param>
+    /// <param name="elite">Whether to spawn this enemy as an elite variant.</param>
+    /// <param name="healthMult">Maximum health multiplier applied when <paramref name="elite"/> is true.</param>
+    /// <param name="speedMult">Movement speed multiplier applied when <paramref name="elite"/> is true.</param>
+    /// <param name="sizeMult">Local scale multiplier applied when <paramref name="elite"/> is true.</param>
     public void Init(SpawnData data, bool elite, float healthMult, float speedMult, float sizeMult)
     {
         anim.runtimeAnimatorController = animCon[data.spriteType];

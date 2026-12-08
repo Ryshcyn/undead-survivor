@@ -1,7 +1,9 @@
 using UnityEngine;
 using UnityEngine.Serialization;
 
-// 创建菜单
+/// <summary>
+/// ScriptableObject defining metadata, per-level stat tables, and projectile/hand visuals for an item.
+/// </summary>
 [CreateAssetMenu(fileName = "Item", menuName = "Scriptable Object/ItemData")]
 public class ItemData : ScriptableObject
 {

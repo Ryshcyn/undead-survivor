@@ -1,6 +1,9 @@
 using System.Collections.Generic;
 using UnityEngine;
 
+/// <summary>
+/// Simple prefab object pool reducing runtime instantiation and garbage collection for enemies and projectiles.
+/// </summary>
 public class PoolManager : MonoBehaviour
 {
     public GameObject[] prefabs;
@@ -17,6 +20,9 @@ public class PoolManager : MonoBehaviour
         }
     }
 
+    /// <summary>Retrieves an inactive pooled instance for <paramref name="index"/>, or instantiates a new one.</summary>
+    /// <param name="index">Prefab index in <see cref="prefabs"/>.</param>
+    /// <returns>An activated <see cref="GameObject"/> ready for initialization.</returns>
     public GameObject Get(int index)
     {
         GameObject select = null;

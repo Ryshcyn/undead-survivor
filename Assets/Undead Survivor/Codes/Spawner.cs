@@ -1,5 +1,9 @@
 using UnityEngine;
 
+/// <summary>
+/// Controls wave-based enemy spawning with smooth stage interpolation, elite probabilities,
+/// and player-health-based adaptive difficulty scaling.
+/// </summary>
 public class Spawner : MonoBehaviour
 {
     public Transform[] spawnPoint;
@@ -30,6 +34,7 @@ public class Spawner : MonoBehaviour
     float adaptiveFactor = 1f; // 动态难度系数
     float performanceCheckTimer;
 
+    /// <summary>Zero-based index of the current difficulty wave.</summary>
     public int Level => level;
 
     void Awake()
@@ -153,7 +158,9 @@ public class Spawner : MonoBehaviour
     }
 }
 
-// 序列化 生成数据类
+/// <summary>
+/// Serializable wave configuration defining enemy appearance, spawn cadence, health, and speed.
+/// </summary>
 [System.Serializable]
 public class SpawnData
 {
