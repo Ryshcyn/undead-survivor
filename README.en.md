@@ -5,7 +5,7 @@
 [![Platform](https://img.shields.io/badge/Release-macOS%20Universal-2A9D8F)](https://github.com/Ryshcyn/undead-survivor/releases/latest)
 [![License: MIT](https://img.shields.io/badge/License-MIT-475569)](LICENSE)
 
-[中文 README](README.md) · [Download macOS Build](https://github.com/Ryshcyn/undead-survivor/releases/latest) · [1-Minute Gameplay Demo](docs/video/Undead_Survivor_Demo.mp4) · [Design Document (CN PDF)](docs/Undead_Survivor_Design_Document_CN.pdf)
+[中文 README](README.md) · [Download macOS Build](https://github.com/Ryshcyn/undead-survivor/releases/latest) · [1-Minute Gameplay Demo](docs/video/Undead_Survivor_Demo.mp4) · [Design & Tech Notes](docs/design-document.en.md)
 
 A 2D top-down roguelike survival game built independently in Unity 6 and C#. Dodge escalating waves of enemies, combine auto-firing weapons and passive gear during each run, and survive 10 progressive stages over 5 minutes to win.
 
@@ -121,7 +121,7 @@ Assets/
     Audio/                   BGM and SFX clips
 Packages/                    Unity package manifest
 ProjectSettings/             Unity project configuration
-docs/                        Design document PDF, screenshots, and gameplay demo video
+docs/                        Bilingual design notes, screenshots, and gameplay demo video
 ```
 
 ---

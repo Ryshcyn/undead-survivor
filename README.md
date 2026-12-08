@@ -5,7 +5,7 @@
 [![Platform](https://img.shields.io/badge/Release-macOS%20Universal-2A9D8F)](https://github.com/Ryshcyn/undead-survivor/releases/latest)
 [![License: MIT](https://img.shields.io/badge/License-MIT-475569)](LICENSE)
 
-[English README](README.en.md) · [下载 macOS 试玩版](https://github.com/Ryshcyn/undead-survivor/releases/latest) · [1 分钟实机演示](docs/video/Undead_Survivor_Demo.mp4) · [游戏设计与技术文档（PDF）](docs/Undead_Survivor_Design_Document_CN.pdf)
+[English README](README.en.md) · [下载 macOS 试玩版](https://github.com/Ryshcyn/undead-survivor/releases/latest) · [1 分钟实机演示](docs/video/Undead_Survivor_Demo.mp4) · [游戏设计与技术说明](docs/design-document.zh-CN.md)
 
 一款使用 Unity 6 与 C# 独立开发的 2D 俯视角 Roguelike 生存游戏。玩家需要操控角色走位、自动索敌作战并搭配局内升级构筑，在 5 分钟内顶住 10 个逐步增强的敌人波次即可通关。
 
@@ -121,7 +121,7 @@ Assets/
     Audio/                   背景音乐与音效
 Packages/                    Unity 包依赖配置
 ProjectSettings/             Unity 项目设置
-docs/                        设计文档 PDF、截图与实机演示视频
+docs/                        中英文设计文档、截图与实机演示视频
 ```
 
 ---
